@@ -1,0 +1,120 @@
+{
+  "schema_version": 2,
+  "tool_version": "v0.5.2",
+  "source": "summarize",
+  "names": 100000,
+  "lookup_errors": 72,
+  "no_record": 74432,
+  "with_https": 25496,
+  "alias_mode": 22,
+  "ech": 10987,
+  "probe_merged": 25496,
+  "alpn": {
+    "h2": 25338,
+    "h3": 16894,
+    "h3-27": 1,
+    "h3-29": 2,
+    "http/1.1": 147
+  },
+  "ech_public_names": {
+    "addr.tools": 1,
+    "calibourcdn.net": 1,
+    "cdn.old.coffee": 1,
+    "cloudflare-ech.com": 10968,
+    "ech.encryptedclienthello.com": 3,
+    "ech.siam-cdn.net": 1,
+    "ech.triplebit.org": 1,
+    "google.com": 3,
+    "ietf.org": 2,
+    "max.ru": 1,
+    "nadeko.net": 1,
+    "nghttp2.org": 1,
+    "numshield-ech.ru": 1,
+    "root.ssl-cert.tiekoetter.net": 2
+  },
+  "dnssec": {
+    "partial": 24,
+    "signed": 3037,
+    "unsigned": 88066,
+    "validated": 8801
+  },
+  "probe_ech": {
+    "accepted": 10984,
+    "failed": 1,
+    "rejected": 2
+  },
+  "rules": {
+    "SVCB004": {
+      "names": 2,
+      "severity": "warn"
+    },
+    "SVCB005": {
+      "names": 1,
+      "severity": "error"
+    },
+    "SVCB006": {
+      "names": 1,
+      "severity": "info"
+    },
+    "SVCB007": {
+      "names": 1,
+      "severity": "error"
+    },
+    "SVCB008": {
+      "names": 2,
+      "severity": "error"
+    },
+    "SVCB014": {
+      "names": 2,
+      "severity": "info"
+    },
+    "SVCB015": {
+      "names": 4,
+      "severity": "info"
+    },
+    "SVCB020": {
+      "names": 129,
+      "severity": "info"
+    },
+    "SVCB021": {
+      "names": 261,
+      "severity": "info"
+    },
+    "SVCB032": {
+      "names": 9959,
+      "severity": "info"
+    },
+    "SVCB033": {
+      "names": 2835,
+      "severity": "warn"
+    },
+    "SVCB040": {
+      "names": 42,
+      "severity": "error"
+    },
+    "SVCB041": {
+      "names": 12,
+      "severity": "error"
+    },
+    "SVCB042": {
+      "names": 146,
+      "severity": "warn"
+    },
+    "SVCB044": {
+      "names": 2,
+      "severity": "error"
+    },
+    "SVCB045": {
+      "names": 1,
+      "severity": "warn"
+    },
+    "SVCB046": {
+      "names": 2,
+      "severity": "warn"
+    },
+    "SVCB047": {
+      "names": 3,
+      "severity": "warn"
+    }
+  }
+}

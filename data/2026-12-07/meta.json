@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-07",
+  "tranco": {
+    "list_id": "8PN5V",
+    "top": 100000,
+    "url": "https://tranco-list.eu/list/8PN5V"
+  },
+  "names": 100000,
+  "resolver": "tls://1.1.1.1",
+  "vantage": "Scaleway, France",
+  "svcbscan_version": "v0.5.2",
+  "started": "2026-12-07T06:00:01Z",
+  "finished": "2026-12-07T06:22:03Z",
+  "durations": {
+    "baseline_seconds": 530,
+    "probe_seconds": 785
+  }
+}
